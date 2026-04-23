@@ -1,236 +1,8 @@
 {
   "qq_number": "1814572494",
   "group_number": "1043476702",
-  "updated_at": "2026-04-22T16:19:30.013036",
+  "updated_at": "2026-04-23T15:52:38.560850",
   "skins": [
-    {
-      "name": "仿iOS",
-      "file": "仿iOS.bds",
-      "thumb": "仿iOS.bds_py_26_default_thumb.png",
-      "full": "仿iOS.bds_py_26_default.png"
-    },
-    {
-      "name": "兔丸脆脆",
-      "file": "兔丸-脆脆.bds",
-      "thumb": "兔丸-脆脆.bds_py_26_default_thumb.png",
-      "full": "兔丸-脆脆.bds_py_26_default.png"
-    },
-    {
-      "name": "古早雨闷闷音",
-      "file": "古早雨闷闷音.bds",
-      "thumb": "古早雨闷闷音.bds_py_26_light_thumb.png",
-      "full": "古早雨闷闷音.bds_py_26_light.png"
-    },
-    {
-      "name": "清新绿爽爽",
-      "file": "清新绿爽爽音.bds",
-      "thumb": "清新绿爽爽音.bds_py_26_light_thumb.png",
-      "full": "清新绿爽爽音.bds_py_26_light.png"
-    },
-    {
-      "name": "白偶心",
-      "file": "白偶心.bds",
-      "thumb": "白偶心.bds_py_26_light_thumb.png",
-      "full": "白偶心.bds_py_26_light.png"
-    },
-    {
-      "name": "雨瞳色-粉",
-      "file": "雨瞳色粉.bds",
-      "thumb": "雨瞳色粉.bds_py_26_light_thumb.png",
-      "full": "雨瞳色粉.bds_py_26_light.png"
-    },
-    {
-      "name": "韩韩的",
-      "file": "韩韩的.bds",
-      "thumb": "韩韩的.bds_py_26_light_thumb.png",
-      "full": "韩韩的.bds_py_26_light.png"
-    },
-    {
-      "name": "雨瞳色-绿",
-      "file": "雨瞳色绿.bds",
-      "thumb": "雨瞳色绿.bds_py_26_light_thumb.png",
-      "full": "雨瞳色绿.bds_py_26_light.png"
-    },
-    {
-      "name": "淡白巧",
-      "file": "淡白巧闷闷.bds",
-      "thumb": "淡白巧闷闷.bds_py_26_light_thumb.png",
-      "full": "淡白巧闷闷.bds_py_26_light.png"
-    },
-    {
-      "name": "雨瞳色",
-      "file": "雨瞳色.bds",
-      "thumb": "雨瞳色.bds_py_26_light_thumb.png",
-      "full": "雨瞳色.bds_py_26_light.png"
-    },
-    {
-      "name": "渐变粉",
-      "file": "渐变粉.bds",
-      "thumb": "渐变粉.bds_py_26_light_thumb.png",
-      "full": "渐变粉.bds_py_26_light.png"
-    },
-    {
-      "name": "古早雨",
-      "file": "古早雨韩文版本.bds",
-      "thumb": "古早雨韩文版本.bds_py_26_light_thumb.png",
-      "full": "古早雨韩文版本.bds_py_26_light.png"
-    },
-    {
-      "name": "古早雨脆闷",
-      "file": "古早雨韩文脆闷.bds",
-      "thumb": "古早雨韩文脆闷.bds_py_26_light_thumb.png",
-      "full": "古早雨韩文脆闷.bds_py_26_light.png"
-    },
-    {
-      "name": "清新绿",
-      "file": "清新绿.bds",
-      "thumb": "清新绿.bds_py_26_light_thumb.png",
-      "full": "清新绿.bds_py_26_light.png"
-    },
-    {
-      "name": "清决泪",
-      "file": "清绝泪.bds",
-      "thumb": "清绝泪.bds_py_26_light_thumb.png",
-      "full": "清绝泪.bds_py_26_light.png"
-    },
-    {
-      "name": "兔丸闷闷",
-      "file": "兔丸-闷闷.bds",
-      "thumb": "兔丸-闷闷.bds_py_26_default_thumb.png",
-      "full": "兔丸-闷闷.bds_py_26_default.png"
-    },
-    {
-      "name": "韩系小猫",
-      "file": "韩系小猫脆脆.bds",
-      "thumb": "韩系小猫脆脆.bds_py_26_light_thumb.png",
-      "full": "韩系小猫脆脆.bds_py_26_light.png"
-    },
-    {
-      "name": "半韩文",
-      "file": "半韩文.bds",
-      "thumb": "半韩文.bds_py_26_light_thumb.png",
-      "full": "半韩文.bds_py_26_light.png"
-    },
-    {
-      "name": "淡白巧",
-      "file": "淡白巧脆脆.bds",
-      "thumb": "淡白巧脆脆.bds_py_26_light_thumb.png",
-      "full": "淡白巧脆脆.bds_py_26_light.png"
-    },
-    {
-      "name": "唉 是熊",
-      "file": "唉是熊脆脆音.bds",
-      "thumb": "唉是熊脆脆音.bds_py_26_light_thumb.png",
-      "full": "唉是熊脆脆音.bds_py_26_light.png"
-    },
-    {
-      "name": "冰岛灰-单音",
-      "file": "冰岛灰-单音.bds",
-      "thumb": "冰岛灰-单音.bds_py_26_light_thumb.png",
-      "full": "冰岛灰-单音.bds_py_26_light.png"
-    },
-    {
-      "name": "冰岛灰",
-      "file": "冰岛灰-脆脆.bds",
-      "thumb": "冰岛灰-脆脆.bds_py_26_light_thumb.png",
-      "full": "冰岛灰-脆脆.bds_py_26_light.png"
-    },
-    {
-      "name": "日系",
-      "file": "日系脆脆音.bds",
-      "thumb": "日系脆脆音.bds_py_26_light_thumb.png",
-      "full": "日系脆脆音.bds_py_26_light.png"
-    },
-    {
-      "name": "烟花听雨时",
-      "file": "烟花听雨时.bds",
-      "thumb": "烟花听雨时.bds_py_26_light_thumb.png",
-      "full": "烟花听雨时.bds_py_26_light.png"
-    },
-    {
-      "name": "古早雨脆脆音",
-      "file": "古早雨脆脆音.bds",
-      "thumb": "古早雨脆脆音.bds_py_26_light_thumb.png",
-      "full": "古早雨脆脆音.bds_py_26_light.png"
-    },
-    {
-      "name": "唉 是熊",
-      "file": "唉是熊闷闷音.bds",
-      "thumb": "唉是熊闷闷音.bds_py_26_light_thumb.png",
-      "full": "唉是熊闷闷音.bds_py_26_light.png"
-    },
-    {
-      "name": "纯白",
-      "file": "纯白.bds",
-      "thumb": "纯白.bds_py_26_light_thumb.png",
-      "full": "纯白.bds_py_26_light.png"
-    },
-    {
-      "name": "渐变粉",
-      "file": "渐变粉闷闷.bds",
-      "thumb": "渐变粉闷闷.bds_py_26_light_thumb.png",
-      "full": "渐变粉闷闷.bds_py_26_light.png"
-    },
-    {
-      "name": "系统风",
-      "file": "系统风.bds",
-      "thumb": "系统风.bds_py_26_light_thumb.png",
-      "full": "系统风.bds_py_26_light.png"
-    },
-    {
-      "name": "水色系",
-      "file": "水色系.bds",
-      "thumb": "水色系.bds_py_26_light_thumb.png",
-      "full": "水色系.bds_py_26_light.png"
-    },
-    {
-      "name": "冰岛灰-闷闷",
-      "file": "冰岛灰-闷闷.bds",
-      "thumb": "冰岛灰-闷闷.bds_py_26_light_thumb.png",
-      "full": "冰岛灰-闷闷.bds_py_26_light.png"
-    },
-    {
-      "name": "说点什么",
-      "file": "说点什么.bds",
-      "thumb": "说点什么.bds_py_26_light_thumb.png",
-      "full": "说点什么.bds_py_26_light.png"
-    },
-    {
-      "name": "血色泪",
-      "file": "血色泪融合-闷闷音.bds",
-      "thumb": "血色泪融合-闷闷音.bds_py_26_light_thumb.png",
-      "full": "血色泪融合-闷闷音.bds_py_26_light.png"
-    },
-    {
-      "name": "日系",
-      "file": "日系闷闷音.bds",
-      "thumb": "日系闷闷音.bds_py_26_light_thumb.png",
-      "full": "日系闷闷音.bds_py_26_light.png"
-    },
-    {
-      "name": "雨瞳色-蓝",
-      "file": "雨瞳色蓝.bds",
-      "thumb": "雨瞳色蓝.bds_py_26_light_thumb.png",
-      "full": "雨瞳色蓝.bds_py_26_light.png"
-    },
-    {
-      "name": "韩系小猫",
-      "file": "韩系小猫闷闷.bds",
-      "thumb": "韩系小猫闷闷.bds_py_26_light_thumb.png",
-      "full": "韩系小猫闷闷.bds_py_26_light.png"
-    },
-    {
-      "name": "包浆兔兔",
-      "file": "包浆兔兔.bds",
-      "thumb": "包浆兔兔.bds_py_26_light_thumb.png",
-      "full": "包浆兔兔.bds_py_26_light.png"
-    },
-    {
-      "name": "血色泪",
-      "file": "血色泪融合-脆脆音.bds",
-      "thumb": "血色泪融合-脆脆音.bds_py_26_light_thumb.png",
-      "full": "血色泪融合-脆脆音.bds_py_26_light.png"
-    },
     {
       "name": "兔丸脆脆",
       "file": "兔丸-脆脆.bdi",
@@ -458,6 +230,234 @@
       "file": "韩系小猫闷闷.bdi",
       "thumb": "韩系小猫闷闷.bdi_py_26_light_thumb.png",
       "full": "韩系小猫闷闷.bdi_py_26_light.png"
+    },
+    {
+      "name": "仿iOS",
+      "file": "仿iOS.bds",
+      "thumb": "仿iOS.bds_py_26_default_thumb.png",
+      "full": "仿iOS.bds_py_26_default.png"
+    },
+    {
+      "name": "兔丸脆脆",
+      "file": "兔丸-脆脆.bds",
+      "thumb": "兔丸-脆脆.bds_py_26_default_thumb.png",
+      "full": "兔丸-脆脆.bds_py_26_default.png"
+    },
+    {
+      "name": "古早雨闷闷音",
+      "file": "古早雨闷闷音.bds",
+      "thumb": "古早雨闷闷音.bds_py_26_light_thumb.png",
+      "full": "古早雨闷闷音.bds_py_26_light.png"
+    },
+    {
+      "name": "清新绿爽爽",
+      "file": "清新绿爽爽音.bds",
+      "thumb": "清新绿爽爽音.bds_py_26_light_thumb.png",
+      "full": "清新绿爽爽音.bds_py_26_light.png"
+    },
+    {
+      "name": "白偶心",
+      "file": "白偶心.bds",
+      "thumb": "白偶心.bds_py_26_light_thumb.png",
+      "full": "白偶心.bds_py_26_light.png"
+    },
+    {
+      "name": "雨瞳色-粉",
+      "file": "雨瞳色粉.bds",
+      "thumb": "雨瞳色粉.bds_py_26_light_thumb.png",
+      "full": "雨瞳色粉.bds_py_26_light.png"
+    },
+    {
+      "name": "韩韩的",
+      "file": "韩韩的.bds",
+      "thumb": "韩韩的.bds_py_26_light_thumb.png",
+      "full": "韩韩的.bds_py_26_light.png"
+    },
+    {
+      "name": "雨瞳色-绿",
+      "file": "雨瞳色绿.bds",
+      "thumb": "雨瞳色绿.bds_py_26_light_thumb.png",
+      "full": "雨瞳色绿.bds_py_26_light.png"
+    },
+    {
+      "name": "淡白巧",
+      "file": "淡白巧闷闷.bds",
+      "thumb": "淡白巧闷闷.bds_py_26_light_thumb.png",
+      "full": "淡白巧闷闷.bds_py_26_light.png"
+    },
+    {
+      "name": "雨瞳色",
+      "file": "雨瞳色.bds",
+      "thumb": "雨瞳色.bds_py_26_light_thumb.png",
+      "full": "雨瞳色.bds_py_26_light.png"
+    },
+    {
+      "name": "渐变粉",
+      "file": "渐变粉.bds",
+      "thumb": "渐变粉.bds_py_26_light_thumb.png",
+      "full": "渐变粉.bds_py_26_light.png"
+    },
+    {
+      "name": "古早雨",
+      "file": "古早雨韩文版本.bds",
+      "thumb": "古早雨韩文版本.bds_py_26_light_thumb.png",
+      "full": "古早雨韩文版本.bds_py_26_light.png"
+    },
+    {
+      "name": "古早雨脆闷",
+      "file": "古早雨韩文脆闷.bds",
+      "thumb": "古早雨韩文脆闷.bds_py_26_light_thumb.png",
+      "full": "古早雨韩文脆闷.bds_py_26_light.png"
+    },
+    {
+      "name": "清新绿",
+      "file": "清新绿.bds",
+      "thumb": "清新绿.bds_py_26_light_thumb.png",
+      "full": "清新绿.bds_py_26_light.png"
+    },
+    {
+      "name": "清决泪",
+      "file": "清绝泪.bds",
+      "thumb": "清绝泪.bds_py_26_light_thumb.png",
+      "full": "清绝泪.bds_py_26_light.png"
+    },
+    {
+      "name": "兔丸闷闷",
+      "file": "兔丸-闷闷.bds",
+      "thumb": "兔丸-闷闷.bds_py_26_default_thumb.png",
+      "full": "兔丸-闷闷.bds_py_26_default.png"
+    },
+    {
+      "name": "韩系小猫",
+      "file": "韩系小猫脆脆.bds",
+      "thumb": "韩系小猫脆脆.bds_py_26_light_thumb.png",
+      "full": "韩系小猫脆脆.bds_py_26_light.png"
+    },
+    {
+      "name": "半韩文",
+      "file": "半韩文.bds",
+      "thumb": "半韩文.bds_py_26_light_thumb.png",
+      "full": "半韩文.bds_py_26_light.png"
+    },
+    {
+      "name": "淡白巧",
+      "file": "淡白巧脆脆.bds",
+      "thumb": "淡白巧脆脆.bds_py_26_light_thumb.png",
+      "full": "淡白巧脆脆.bds_py_26_light.png"
+    },
+    {
+      "name": "唉 是熊",
+      "file": "唉是熊脆脆音.bds",
+      "thumb": "唉是熊脆脆音.bds_py_26_light_thumb.png",
+      "full": "唉是熊脆脆音.bds_py_26_light.png"
+    },
+    {
+      "name": "冰岛灰-单音",
+      "file": "冰岛灰-单音.bds",
+      "thumb": "冰岛灰-单音.bds_py_26_light_thumb.png",
+      "full": "冰岛灰-单音.bds_py_26_light.png"
+    },
+    {
+      "name": "冰岛灰",
+      "file": "冰岛灰-脆脆.bds",
+      "thumb": "冰岛灰-脆脆.bds_py_26_light_thumb.png",
+      "full": "冰岛灰-脆脆.bds_py_26_light.png"
+    },
+    {
+      "name": "日系",
+      "file": "日系脆脆音.bds",
+      "thumb": "日系脆脆音.bds_py_26_light_thumb.png",
+      "full": "日系脆脆音.bds_py_26_light.png"
+    },
+    {
+      "name": "烟花听雨时",
+      "file": "烟花听雨时.bds",
+      "thumb": "烟花听雨时.bds_py_26_light_thumb.png",
+      "full": "烟花听雨时.bds_py_26_light.png"
+    },
+    {
+      "name": "古早雨脆脆音",
+      "file": "古早雨脆脆音.bds",
+      "thumb": "古早雨脆脆音.bds_py_26_light_thumb.png",
+      "full": "古早雨脆脆音.bds_py_26_light.png"
+    },
+    {
+      "name": "唉 是熊",
+      "file": "唉是熊闷闷音.bds",
+      "thumb": "唉是熊闷闷音.bds_py_26_light_thumb.png",
+      "full": "唉是熊闷闷音.bds_py_26_light.png"
+    },
+    {
+      "name": "纯白",
+      "file": "纯白.bds",
+      "thumb": "纯白.bds_py_26_light_thumb.png",
+      "full": "纯白.bds_py_26_light.png"
+    },
+    {
+      "name": "渐变粉",
+      "file": "渐变粉闷闷.bds",
+      "thumb": "渐变粉闷闷.bds_py_26_light_thumb.png",
+      "full": "渐变粉闷闷.bds_py_26_light.png"
+    },
+    {
+      "name": "系统风",
+      "file": "系统风.bds",
+      "thumb": "系统风.bds_py_26_light_thumb.png",
+      "full": "系统风.bds_py_26_light.png"
+    },
+    {
+      "name": "水色系",
+      "file": "水色系.bds",
+      "thumb": "水色系.bds_py_26_light_thumb.png",
+      "full": "水色系.bds_py_26_light.png"
+    },
+    {
+      "name": "冰岛灰-闷闷",
+      "file": "冰岛灰-闷闷.bds",
+      "thumb": "冰岛灰-闷闷.bds_py_26_light_thumb.png",
+      "full": "冰岛灰-闷闷.bds_py_26_light.png"
+    },
+    {
+      "name": "说点什么",
+      "file": "说点什么.bds",
+      "thumb": "说点什么.bds_py_26_light_thumb.png",
+      "full": "说点什么.bds_py_26_light.png"
+    },
+    {
+      "name": "血色泪",
+      "file": "血色泪融合-闷闷音.bds",
+      "thumb": "血色泪融合-闷闷音.bds_py_26_light_thumb.png",
+      "full": "血色泪融合-闷闷音.bds_py_26_light.png"
+    },
+    {
+      "name": "日系",
+      "file": "日系闷闷音.bds",
+      "thumb": "日系闷闷音.bds_py_26_light_thumb.png",
+      "full": "日系闷闷音.bds_py_26_light.png"
+    },
+    {
+      "name": "雨瞳色-蓝",
+      "file": "雨瞳色蓝.bds",
+      "thumb": "雨瞳色蓝.bds_py_26_light_thumb.png",
+      "full": "雨瞳色蓝.bds_py_26_light.png"
+    },
+    {
+      "name": "韩系小猫",
+      "file": "韩系小猫闷闷.bds",
+      "thumb": "韩系小猫闷闷.bds_py_26_light_thumb.png",
+      "full": "韩系小猫闷闷.bds_py_26_light.png"
+    },
+    {
+      "name": "包浆兔兔",
+      "file": "包浆兔兔.bds",
+      "thumb": "包浆兔兔.bds_py_26_light_thumb.png",
+      "full": "包浆兔兔.bds_py_26_light.png"
+    },
+    {
+      "name": "血色泪",
+      "file": "血色泪融合-脆脆音.bds",
+      "thumb": "血色泪融合-脆脆音.bds_py_26_light_thumb.png",
+      "full": "血色泪融合-脆脆音.bds_py_26_light.png"
     }
   ]
 }
